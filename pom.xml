@@ -30,9 +30,3 @@
 </plugins>
   </build>
 </project>
-
-
-# we are not using web.xml file in this project 
-  so we adding this "failOnMissingWebXml=false" 
-  it tells Maven, build the war file even if 
-  the project does not contain a web.xml file.
