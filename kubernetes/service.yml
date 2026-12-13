@@ -1,0 +1,18 @@
+appVersion: v1
+kind: Service
+metadata:
+  name: eks-webapp-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: eks-webapp
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080  
+
+
+# type: LoadBalancer – Exposes our application through an AWS load balancer.
+# port: 80 – The port users access.
+# targetPort: 8080 – The port where our Tomcat application runs.
+# selector – Connects the Service to our application pods.
