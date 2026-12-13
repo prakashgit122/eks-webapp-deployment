@@ -19,11 +19,20 @@
   <build>
     <finalName>maven-web-app</finalName>
     <plugins>
-      <plugin>
+    <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-war-plugin</artifactId>
         <version>3.3.1</version>
-      </plugin>
-    </plugins>
+        <configuration>
+            <failOnMissingWebXml>false</failOnMissingWebXml>
+        </configuration>
+    </plugin>
+</plugins>
   </build>
 </project>
+
+
+# we are not using web.xml file in this project 
+  so we adding this "failOnMissingWebXml=false" 
+  it tells Maven, build the war file even if 
+  the project does not contain a web.xml file.
